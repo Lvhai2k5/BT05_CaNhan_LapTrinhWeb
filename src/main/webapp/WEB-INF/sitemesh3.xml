@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemesh>
+  <!-- map all pages to decorators/web.jsp -->
+  <mapping path="/*" name="web" decorator="web.jsp"/>
+  <!-- exclude API paths (nếu có) -->
+  <mapping path="/api*" exclude="true"/>
+</sitemesh>
